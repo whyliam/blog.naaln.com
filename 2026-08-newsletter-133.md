@@ -9,8 +9,9 @@ tags:
   - Agent
   - Infrastructure
 description: 当 AI 能生成代码、自主协作、管理彼此，程序员的价值锚点必须上移到「想法」和「设计」。本期从 antirez 的 Control the ideas 出发，串联 Cloudflare OS、Agent Plugins、herdr 等基础设施变革，以及 Jeff Dean 出走、OpenAI 智能体安全事件等行业大事。
-created: 2026-08-20 12:39:19
-updated: 2026-08-23 11:31:31
+published_at: 2026-08-08T10:00:00
+created: 2026-08-20T12:39:19
+updated: 2026-08-23T11:31:31
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-08-23-f8c6fbc2e081443446d18c61e75669a7.webp-basicBlog)

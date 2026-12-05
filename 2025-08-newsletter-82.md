@@ -11,6 +11,7 @@ tags:
   - Life
   - Newsletter
 description: 内容AI时代信息搜集致内容价值感下降倡导回归真实热情工具部分有闲鱼监控机器人LiYing图像处理工具和ZeoSeven Fonts字体平台观电影《浪浪山小妖怪》探讨在忙碌中保持朴素善意。
+published_at: 2025-08-16T20:00:00
 series: Newsletter 周刊
 ---
 

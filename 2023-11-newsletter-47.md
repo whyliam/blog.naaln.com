@@ -10,6 +10,7 @@ tags:
   - Observation
   - Writing
 description: 内容涵盖自我管理策略、聚焦优势、统计时间和专注任务；中国社会进步与个体受益的矛盾；现代性危机、互联网舆论和躺平内卷；信息时代激发创造力方法如主动信息消费、做笔记、解释概念和创意活动。
+published_at: 2023-11-19T20:00:00
 series: Newsletter 周刊
 ---
 

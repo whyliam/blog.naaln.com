@@ -11,6 +11,7 @@ tags:
   - KnowledgeManagement
   - CognitiveBiases
 description: 内容分为等待、信号传递、马斯克管理三部分，介绍等待的必然性和相处方法，阐释行为中的信号机制与社交网络设计，并阐述马斯克的五步工作法及其管理理念。
+published_at: 2023-10-01T20:00:00
 series: Newsletter 周刊
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: L37_重新塑造活方式和社会结构
+title: L37_重新塑造生活方式和社会结构
 date: 2023/09/10 20:00:00
 categories:
   - Notes & Reflections
@@ -11,6 +11,7 @@ tags:
   - InformationOverload
   - SystemsThinking
 description: 本篇探讨印刷机引发的信息革命，阐述媒体是人体的延伸，揭示社交网络以地位与资本为驱动的工作量证明机制，分析信息过量导致的孤立与生产力悖论。
+published_at: 2023-09-10T20:00:00
 series: Newsletter 周刊
 ---
 

@@ -9,9 +9,10 @@ tags:
   - Agent
   - DecisionMaking
 description: 300 个 Agent 管理跨境电商全流程，但操作者说真正的价值在选品判断和市场押注。AI 把执行门槛压到接近零，判断力的缺口反而更大。本期还关注：消费级 AI 的哑铃市场、Figure 机器人首超人类员工、开源 AI 政策之争。
+published_at: 2026-06-20T10:00:00
 series: Newsletter 周刊
-created: 2026-06-24 17:55:06
-updated: 2026-06-26 18:17:32
+created: 2026-06-24T17:55:06
+updated: 2026-06-26T18:17:32
 ---
 
 ![](https://pics.naaln.com/2026-06-24-de78f10c32790448621d477a07c199de.webp-basicBlog)

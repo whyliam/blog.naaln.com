@@ -9,8 +9,9 @@ tags:
   - Curation
   - FutureOfWork
 description: AI 让实现变便宜了但没有让判断变便宜——从 FDE 角色兴起、重构经济学到设计系统必选项，本期聚焦 AI 时代判断力的价值，以及如何在噪音中练习在场。
-created: 2026-08-20 12:43:25
-updated: 2026-10-08 11:24:47
+published_at: 2026-08-15T10:00:00
+created: 2026-08-20T12:43:25
+updated: 2026-10-08T11:24:47
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-08-23-259c3095e9e1568a2859afb50844e624.webp-basicBlog)

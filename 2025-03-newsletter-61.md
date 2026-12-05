@@ -11,6 +11,7 @@ tags:
   - SystemsThinking
   - Newsletter
 description: AI原生公司通过小团队编排AI代理实现业务自动化，挑战传统组织架构；GPT推动编程自动化，催生需求架构师角色；企业AI转型常陷入盲目跟风，需数据治理与流程重构；自回归模型的学习局限暴露出人机认知鸿沟；大厂壁垒被创新企业打破，NVIDIA的算力预言指向zettascale时代，开启边缘计算、推理爆发、机器人与数字孪生的新纪元。
+published_at: 2025-03-21T20:00:00
 series: Newsletter 周刊
 ---
 

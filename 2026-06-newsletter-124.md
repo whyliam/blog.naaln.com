@@ -9,8 +9,9 @@ tags:
   - DesignPhilosophy
   - Product
 description: 当AI让每个人都能交出可运行的demo，品味、判断力与框架创造力才是真正的稀缺资源。从黑客松评委的错位感到设计工具的终局，再到浏览器入口从「去哪里」到「做什么」的重构。
-created: 2026-06-14 22:43:49
-updated: 2026-06-26 18:17:37
+published_at: 2026-06-06T22:30:00
+created: 2026-06-14T22:43:49
+updated: 2026-06-26T18:17:37
 series: Newsletter 周刊
 ---
 

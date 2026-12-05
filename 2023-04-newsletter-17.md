@@ -11,6 +11,7 @@ tags:
   - DecisionMaking
   - Observation
 description: 人类相较人工智能拥有偏见、狭隘与认知缺陷的优势，指出深度注意力正被超注意力取代，导致倾听、创造、强烈情绪、消极做事、真实友情与真实自我的缺失，呼吁在重大事务中避免等靠要的弱势文化，主动承担决策责任。
+published_at: 2023-04-23T20:00:00
 series: Newsletter 周刊
 ---
 

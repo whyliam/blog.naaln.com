@@ -9,8 +9,9 @@ tags:
   - Infrastructure
   - AINative
 description: Stripe 收购 OpenRouter、Cursor 发布 Origin 代码托管、Claude Computer Use 正式版——同一周内，AI Agent 独立运转所需的支付、住所、眼睛和手全部到位。这不再是「AI 能不能做」的问题，而是「谁控制管道」的问题。
-created: 2026-08-23 10:00:57
-updated: 2026-08-23 11:28:55
+published_at: 2026-08-22T10:00:00
+created: 2026-08-23T10:00:57
+updated: 2026-12-05T10:39:49
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-08-23-5acf7e670f658f4915a88327aafcc1f8.webp-basicBlog)
@@ -246,9 +247,3 @@ The New Yorker 的 Kyle Chayka 走得更远——他指出 Claude 的设计工�
 - **梁文峰投资者交流会逐字稿**：DeepSeek 创始人回答投资者关于技术路线图、开源策略、Agent 演进路径的完整记录。
 - **The Impact of AI on the U.S. Labor Market**：「AI 对劳动市场的第一个可测量效应是工资压缩，而非就业替代」——工资被挤压了，但工作还没消失。
 - **State of AI Safety in China**：127 页，核心转向——中国 AI 安全治理正从「管模型输出什么」转向「管 AI 能做什么动作、这些动作如何影响用户和社会」。
-
----
-
-这是管道全部通了之后的第一周。Agent 有了眼睛、手、钱包和住所。接下来的问题不再是「AI 能不能做」，而是：谁掌握选择权？谁掌握结算权？谁掌握数据通路？
-
-这些问题的答案，可能比任何一个模型本身都重要。

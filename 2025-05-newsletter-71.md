@@ -11,6 +11,7 @@ tags:
   - OpenSource
   - Strategy
 description: 人工智能从概念演变为基础技术，2025年关键趋势包括自主智能体崛起、多模态AI和开源动态，前沿模型如GPT-5、Claude 4和DeepSeek R1-0528，经济影响显著。
+published_at: 2025-05-30T20:00:00
 series: Newsletter 周刊
 ---
 

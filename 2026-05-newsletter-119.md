@@ -11,8 +11,9 @@ tags:
   - Workflow
   - Newsletter
 description: Notion 用软件工厂模式重构了 AI 智能体开发范式，而模型在长上下文中主动选择偷懒的发现，让 Harness Engineering 的缰绳理论面临尴尬。AI 硬件出海、Claude Design 冲击 Figma、以及速溶咖啡的百年发明史——这期的主题是：当工具越来越聪明，我们该学会什么时候收手。
-created: 2026-06-14 23:27:29
-updated: 2026-06-15 19:04:31
+published_at: 2026-05-02T10:00:00
+created: 2026-06-14T23:27:29
+updated: 2026-06-15T19:04:31
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-05-10-1d322087efcc4539a49306ff8ec25462.png-basicBlog)

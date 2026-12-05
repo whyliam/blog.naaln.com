@@ -9,8 +9,9 @@ tags:
   - Workflow
   - Infrastructure
 description: 大家都在把什么都丢给大模型，却很少算过账——那只是把「读不完」的成本换成了「账单读不完」。当算力可能涨十倍，真正的手艺是把 LLM 放对位置：让它定义标准而不是每天执行标准，去噪去重排序交给便宜稳定的「古法 AI」。省下的从来不是模型，是位置。
-created: 2026-07-31 10:31:51
-updated: 2026-07-31 14:36:12
+published_at: 2026-08-01T10:00:00
+created: 2026-07-31T10:31:51
+updated: 2026-07-31T14:36:12
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-07-31-c104fbf3df1500214f3940e7fb51eca0.webp-basicBlog)

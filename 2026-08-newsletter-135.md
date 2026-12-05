@@ -9,8 +9,9 @@ tags:
   - ProductThinking
   - AICoding
 description: AI 把「及格」变得极其廉价，却也让 60 分不再值钱。这一期从 Cursor 图标的一年手绘、范冰讲的「彻底重构才有 10 倍突破」，到 tw93 的「大巧若拙」，聊的是同一件事——真正拉开差距的，是那些不能外包给模型的笨功夫：手工打磨、彻底重构、给 AI 慢慢喂出一个脑子。
-created: 2026-08-20 12:34:29
-updated: 2026-10-08 10:25:06
+published_at: 2026-08-20T10:00:00
+created: 2026-08-20T12:34:29
+updated: 2026-12-05T10:40:03
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-08-23-8c17b2b40f794bc9efdd670323658204.webp-basicBlog)

@@ -9,9 +9,10 @@ tags:
   - FutureOfWork
   - Trust
 description: 从一位创业者被 AI 清空的硬盘说起，串起本周三份周刊与 GPT-5.6 发布：当机器越来越能干，人真正不可替代的不是能力上限，而是「分寸」的下限——什么时候该退、该问、该把方向盘交回给人。
+published_at: 2026-07-11T10:00:00
 series: Newsletter 周刊
-created: 2026-07-11 20:01:01
-updated: 2026-07-31 14:34:01
+created: 2026-07-11T20:01:01
+updated: 2026-07-31T14:34:01
 ---
 
 ![](https://pics.naaln.com/2026-07-31-d4f021400811928a7be4bc248168892b.webp-basicBlog)

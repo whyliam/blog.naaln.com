@@ -10,6 +10,7 @@ tags:
   - SystemsThinking
   - Learning
 description: 记笔记是信息预处理，通过用自己的话整理、标签建立网络和回顾内化来帮助未来解决问题；提高工作效率应做正确的事、选择热爱领域与积极同事并列出清单；提升决策质量需深思熟虑而非加快思考速度，培养认知模式和专注力。
+published_at: 2023-12-10T20:00:00
 series: Newsletter 周刊
 ---
 

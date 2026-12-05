@@ -9,8 +9,9 @@ tags:
   - Economy
   - CreativeAI
 description: 当AI让执行趋近零成本，判断力成为唯一无法被替代的能力。从Claude Code舰队编排到AI安全边界重构，从工具定价风暴到创意生成跨越恐怖谷，探讨加速时代什么真正值钱。
-created: 2026-06-14 22:43:49
-updated: 2026-06-24 18:09:45
+published_at: 2026-05-30T22:30:00
+created: 2026-06-14T22:43:49
+updated: 2026-06-24T18:09:45
 series: Newsletter 周刊
 ---
 

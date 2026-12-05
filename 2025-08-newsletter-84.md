@@ -11,6 +11,7 @@ tags:
   - Newsletter
   - Cognition
 description: 从大脑神经机制阐述时间感可变及延展方法；介绍nano-banana在角色一致性光影逻辑和照片级真实感上的突破并以台球序列等案例展示编辑能力；简述anyquery通过插件实现多源数据SQL查询
+published_at: 2025-08-30T20:00:00
 series: Newsletter 周刊
 ---
 

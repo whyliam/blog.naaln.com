@@ -10,6 +10,7 @@ tags:
   - SystemDesign
   - ProductThinking
 description: 围绕智能体系统与工作流系统的构建，提出以增强型大语言模型为基础的可组合、易调试、透明化实践，指出系统复杂性只在效果显著提升时值得引入；通过Cursor与Arc的案例揭示AI产品在技术、成本与真实需求之间的匹配边界，强调聚焦核心场景、获取真实反馈的关键；介绍DeepSeek新模型在Lean4形式化证明中的递归分解与模型协同，展现提升数学推理精度与效率的新范式。
+published_at: 2025-05-02T20:00:00
 series: Newsletter 周刊
 ---
 

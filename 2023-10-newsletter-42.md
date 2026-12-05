@@ -10,6 +10,7 @@ tags:
   - Observation
   - CognitiveBiases
 description: 中国房地产市场与农业人口存在拮抗关系，户籍双轨制等制度影响城乡结构；决策的关键在于正确问题导向，通过界定、分析、制定方案等步骤；模仿欲望理论揭示社会冲突源于欲望趋同，呼吁独立思考。
+published_at: 2023-10-15T20:00:00
 series: Newsletter 周刊
 ---
 

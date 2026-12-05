@@ -11,6 +11,7 @@ tags:
   - CareerStrategy
   - LongTermism
 description: 每年制定净收益与净问题两列表管理习惯，进行能量审计识别工作活动能量赋予定位天才地带，迷茫时选择挑战路径学习问题。
+published_at: 2023-01-08T20:00:00
 series: Newsletter 周刊
 ---
 

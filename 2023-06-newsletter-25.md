@@ -10,6 +10,7 @@ tags:
   - Observation
   - Life
 description: 香农的五种解题法包括简化问题、寻找类似问题、重述问题、泛化思路、结构分析和逆向思考。欲望来源于模仿，模仿对象相近会产生冲突。摆脱错误二元对立，我什么都不是能获得自由。
+published_at: 2023-06-18T20:00:00
 series: Newsletter 周刊
 ---
 

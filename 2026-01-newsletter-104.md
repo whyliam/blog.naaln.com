@@ -11,6 +11,7 @@ tags:
   - FutureOfWork
   - Strategy
 description: 探讨2026年的商业思维重构、AI原生软件时代以及能源决定AI竞赛的未来
+published_at: 2026-01-17T04:53:11
 series: Newsletter 周刊
 ---
 

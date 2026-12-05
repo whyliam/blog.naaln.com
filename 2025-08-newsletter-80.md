@@ -10,6 +10,7 @@ tags:
   - Strategy
   - AI
 description: 本期报告聚焦OpenAI大语言模型发布延期的战略与安全考量、ChatGPT对批判性思维的潜在侵蚀及学习模式的应对、智谱AI开源的低成本模型、Manus多智能体协作革新任务编排、微软EdgeCopilot将浏览器转型为智能助理、以及AI产品经理在不确定性、伦理、信任与跨职能协作中的角色演进。
+published_at: 2025-08-02T20:00:00
 series: Newsletter 周刊
 ---
 

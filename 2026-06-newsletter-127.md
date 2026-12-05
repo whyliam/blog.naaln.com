@@ -9,8 +9,9 @@ tags:
   - AICoding
   - FutureOfWork
 description: 从 Loop Engineering 到微信 AI 专属卡，当 AI 从等待指令变成主动循环，我们的角色从写代码的人变成了设计规则、验证结果的人。本期深度拆解这一范式跳跃。
-created: 2026-06-26 13:01:11
-updated: 2026-06-26 18:17:23
+published_at: 2026-06-26T10:00:00
+created: 2026-06-26T13:01:11
+updated: 2026-06-26T18:17:23
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-06-26-a083f7d336b53888054a0ac91c3b4008.webp-basicBlog)

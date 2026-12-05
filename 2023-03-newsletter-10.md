@@ -10,6 +10,7 @@ tags:
   - DecisionMaking
   - Life
 description: 人类通过模仿获得欲望，读书以五本书形成独特视角，区分目标与手段避免过度消费并实现生活价值，内在安宁通过艺术观察、自我提问、独处沉淀、微小享受、寻求智慧、制定准则及坚持爱好等二十八种方式实现。
+published_at: 2023-03-05T20:00:00
 series: Newsletter 周刊
 ---
 

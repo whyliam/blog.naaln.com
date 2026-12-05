@@ -11,8 +11,9 @@ tags:
   - Learning
   - Newsletter
 description: Claude Code之父宣布编程已被AI彻底解决，Hermes多Agent组建跨境电商团队，AI时代教育该鸡什么方向
-created: 2026-06-15 00:22:46
-updated: 2026-06-15 19:04:34
+published_at: 2026-05-09T20:58:37
+created: 2026-06-15T00:22:46
+updated: 2026-06-15T19:04:34
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-05-10-af1780900a144633bbd8a19a4c449f49.png-basicBlog)

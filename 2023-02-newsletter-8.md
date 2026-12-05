@@ -11,6 +11,7 @@ tags:
   - SystemsThinking
   - MentalModels
 description: 加缪的自我认识警句阐明人到三十应接受自身，探讨时间为何总显不足，揭示社会竞争与文化体验的双重驱动力，随后阐释人类根本动机强调地位提升与后代成功，再呈现林军团长的九项师长指南，强调勤快、意图把握、调查、作战决策等关键素养。
+published_at: 2023-02-19T20:00:00
 series: Newsletter 周刊
 ---
 

@@ -9,8 +9,9 @@ tags:
   - Economy
   - FutureOfWork
 description: Anthropic与OpenAI同周秘密IPO，中国开源模型成本再探新低，OpenRouter Fusion证明半价组合可击败旗舰。当智力的价格以周为单位崩塌，真正的问题是：谁来定义值多少钱？
-created: 2026-06-15 15:06:02
-updated: 2026-06-26 18:17:35
+published_at: 2026-06-13T10:00:00
+created: 2026-06-15T15:06:02
+updated: 2026-06-26T18:17:35
 series: Newsletter 周刊
 ---
 

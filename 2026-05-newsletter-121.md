@@ -11,8 +11,9 @@ tags:
   - SystemDesign
   - ProductThinking
 description: Jakob Nielsen 提出意图驱动 UX 新范式，JetBrains Air 开启多 Agent 编排时代，Notion Agent 跳票一年后成转化率最高功能，小红书四年 AI 转型的摇摆与坚持
-created: 2026-06-14 23:31:30
-updated: 2026-06-24 18:08:54
+published_at: 2026-05-16T10:30:00
+created: 2026-06-14T23:31:30
+updated: 2026-06-24T18:08:54
 series: Newsletter 周刊
 ---
 

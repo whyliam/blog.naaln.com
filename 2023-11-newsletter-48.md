@@ -11,6 +11,7 @@ tags:
   - Growth
   - SystemsThinking
 description: 刺猬概念倡导聚焦个人和企业核心优势以达到卓越，Sam Altman 总结成功理念强调非线性成长、创新思维和资产积累，而 Marc Andreessen 断言只有技术是永恒的增长动力。
+published_at: 2023-11-26T20:00:00
 series: Newsletter 周刊
 ---
 

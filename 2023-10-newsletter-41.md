@@ -11,6 +11,7 @@ tags:
   - SystemsThinking
   - Strategy
 description: 保护时间减少重复性工作和会议，回购时间雇人转移低价值任务填充高价值日程，个人品牌通过做印象深刻的事形成一致性和议价权。
+published_at: 2023-10-08T20:00:00
 series: Newsletter 周刊
 ---
 

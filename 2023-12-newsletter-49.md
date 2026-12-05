@@ -11,6 +11,7 @@ tags:
   - Observation
   - Life
 description: 信息管理需专注核心避免过载，AI变革引发社会财富不均需政策调整促进公平分配，冲突处理以解决问题为目标可深化关系。
+published_at: 2023-12-03T20:00:00
 series: Newsletter 周刊
 ---
 

@@ -11,6 +11,7 @@ tags:
   - Learning
   - SystemsThinking
 description: 人工智能发展替代工作智慧部分，数据成关键资源，教育受挑战需改革以培养独立思考和价值判断；费曼学习法强调通过讲解实践简化知识实现有效学习。
+published_at: 2023-04-08T20:00:00
 series: Newsletter 周刊
 ---
 

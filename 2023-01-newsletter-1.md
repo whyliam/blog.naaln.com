@@ -11,6 +11,7 @@ tags:
   - Focus
   - Research
 description: 这封newsletter倡导以深度生活态度为核心，通过精简信息减少熵增干扰，个人研究专注长期价值问题，以客户视角为导向进行创新实践。
+published_at: 2023-01-01T20:00:00
 series: Newsletter 周刊
 ---
 

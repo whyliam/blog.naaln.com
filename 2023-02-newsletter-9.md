@@ -11,6 +11,7 @@ tags:
   - Observation
   - Newsletter
 description: 毛泽东提出不调查就应停止发言，结论须在调查后得出；年轻人应把民族意识转化为天下情怀；ChatGPT是网络文本的有损压缩，信息呈现模糊且可能失真；占有欲、竞争、虚荣、对权力的热爱是驱动人类行为的核心动机，并指明其历史与社会影响。
+published_at: 2023-02-26T20:00:00
 series: Newsletter 周刊
 ---
 

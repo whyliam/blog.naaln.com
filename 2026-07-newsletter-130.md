@@ -9,9 +9,10 @@ tags:
   - FutureOfWork
   - Aesthetics
 description: 当 AI 让「做东西」变得几乎免费，稀缺的就不再是产能，而是判断、品味和那层「谁来把方向盘」的引导层——价值正从模型本身，挪到模型之外。
+published_at: 2026-07-18T10:00:00
 series: Newsletter 周刊
-created: 2026-07-21 10:00:00
-updated: 2026-07-31 14:34:47
+created: 2026-07-21T10:00:00
+updated: 2026-07-31T14:34:47
 ---
 ![](https://pics.naaln.com/2026-07-31-d4b028d1c4ce5c7bbe4e5dd77f753571.webp-basicBlog)
 

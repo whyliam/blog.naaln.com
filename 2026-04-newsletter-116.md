@@ -11,6 +11,7 @@ tags:
   - KnowledgeManagement
   - Observation
 description: Block 想把公司本身做成一种 intelligence，而不是给每个人配一个 Copilot。当 AI 把执行变成水电煤，护城河回流到审美、判断和现实世界的交付能力。换电机不等于重新设计工厂。
+published_at: 2026-04-11T11:48:15
 series: Newsletter 周刊
 ---
 

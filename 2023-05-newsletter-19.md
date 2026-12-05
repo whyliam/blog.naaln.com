@@ -10,6 +10,7 @@ tags:
   - CareerStrategy
   - SystemsThinking
 description: 科技公司曾以福利吸引人才，现因经济压力优化盈利致裁员。职业倦怠特征为疲惫、愤世嫉俗和无力感，需远离压力源方可恢复。三十七规则建议采样部分选项后选择最佳，平衡探索与利用。
+published_at: 2023-05-07T20:00:00
 series: Newsletter 周刊
 ---
 

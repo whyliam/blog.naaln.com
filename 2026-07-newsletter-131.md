@@ -9,8 +9,9 @@ tags:
   - AgenticAI
   - Trust
 description: AI 越强，人却越忙——当执行成本趋近于零，人被挤到任务的两头：开头设定问题、给框架，结尾判断质量、接住信任与责任。从 human sandwich 到 25/50/25，聊聊价值为什么从「会执行」迁移到「会判断」。
-created: 2026-07-31 10:14:17
-updated: 2026-07-31 14:35:24
+published_at: 2026-07-25T10:00:00
+created: 2026-07-31T10:14:17
+updated: 2026-07-31T14:35:24
 series: Newsletter 周刊
 ---
 ![](https://pics.naaln.com/2026-07-31-d44a8b386052ab6422935f099032ccf8.webp-basicBlog)

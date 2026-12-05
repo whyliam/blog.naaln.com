@@ -10,8 +10,9 @@ tags:
   - Tooling
   - Product
 description: Motiff关停、妙鸭解散，AI正在吞噬自己催生的工具。但真正有意思的不是谁死了，而是谁在这片废墟上长出了新东西。
-created: 2026-06-15 00:22:46
-updated: 2026-06-15 19:04:39
+published_at: 2026-05-23T10:00:00
+created: 2026-06-15T00:22:46
+updated: 2026-06-15T19:04:39
 series: Newsletter 周刊
 ---
 

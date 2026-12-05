@@ -11,6 +11,7 @@ tags:
   - AI
   - Learning
 description: AI辅助体检报告解读和健康管理，但不能替代医生。分析集体利益与个人权益的平衡。介绍AI学习工具如秘塔产品。新闻涵盖钉钉AI产品、AI产品经理职责、合成内容标识法规和收购事件。
+published_at: 2025-09-06T11:38:00
 series: Newsletter 周刊
 ---
 

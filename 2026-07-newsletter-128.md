@@ -9,8 +9,9 @@ tags:
   - AgenticAI
   - Ethics
 description: 从「哈勃半径」三层记忆架构到 Anthropic 追踪代码争议，从企业 AI「三脑问题」到 Figma 结构性危机——本周 7 篇周报与 12 条 AI 快讯，探讨 AI 时代的用户主权：你的可观测宇宙有多大。
-created: 2026-07-02 13:19:20
-updated: 2026-07-02 17:49:34
+published_at: 2026-07-04T10:00:00
+created: 2026-07-02T13:19:20
+updated: 2026-07-02T17:49:34
 series: Newsletter 周刊
 ---
 

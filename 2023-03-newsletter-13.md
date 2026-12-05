@@ -11,6 +11,7 @@ tags:
   - Newsletter
   - Observation
 description: 本篇汇总要点，首先SamAltman在与LexFridman的对谈中强调AI是人类集体成果，需共享并赋予用户全局指令能力，OpenAI非营利属性帮助抗市场压力；其次信息过载和时间的稀缺是根本问题，建议将未读信息视为河流而非需清空的桶，接受无法兼顾全部，只专注最重要的事；最后抖音电商直播账号大多以数量对抗算法，视频功利同质，头部账号靠人设IP，可通过塑造人设或付费双赢脱离困境。
+published_at: 2023-03-26T20:00:00
 series: Newsletter 周刊
 ---
 
