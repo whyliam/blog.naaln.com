@@ -19,7 +19,7 @@ updated: 2026-12-28T21:45:55
 
 本周我去了日本，去长野看了雪猴泡温泉。好惬意！
 
-![长野地狱谷，一只雪猴闭着眼睛趴在温泉池边](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Wild_Winter_Primates_%28Unsplash%29.jpg/1280px-Wild_Winter_Primates_%28Unsplash%29.jpg)
+![长野地狱谷，一只雪猴闭着眼睛趴在温泉池边](https://pics.naaln.com/2026-12-28-dc3db643921c48d98aac14f46ba7884d.jpg-basicBlog)
 
 *摄影 / [nomao saeki](https://commons.wikimedia.org/wiki/File:Wild_Winter_Primates_%28Unsplash%29.jpg)*
 
