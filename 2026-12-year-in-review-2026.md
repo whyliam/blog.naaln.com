@@ -1,7 +1,7 @@
 ---
 title: 2026 年终总结｜自己的时间就是自己的
 date: 2026/12/28 00:00:00
-updated: 2026-12-28 20:14:13
+updated: 2026-12-28 21:42:52
 categories:
   - Notes & Reflections
 tags:
@@ -28,31 +28,31 @@ description: 想留一个晚上给自己，一个晚上陪家人。做东西的�
 
 - **斯德哥尔摩。** 到码头一看，水面都结冰了，我以为轮渡停了。问了加油站的店员，说还开。我们又回去等，船真来了，一路破冰开到动物园岛。我坐在船上，还在担心那张 75 分钟的换乘票会不会过期。
 
-  <img src="https://pics.naaln.com/2026-12-28-34fce245d20d4080b3993bab5d47d74b.png-basicBlog" alt="2 月 8 日，斯德哥尔摩轮渡沿途的碎冰（AI 重绘）" width="520">
+  <img src="https://pics.naaln.com/2026-12-28-34fce245d20d4080b3993bab5d47d74b.png-basicBlog" alt="斯德哥尔摩轮渡沿途的碎冰" width="520">
 
-  *2 月 8 日，斯德哥尔摩轮渡沿途的碎冰（AI 重绘）。*
+  *2 月 8 日，斯德哥尔摩轮渡沿途的碎冰。*
 
 - **瑞典基律纳附近。** 去过了一个惦记很久的雪地营地。下午自己砍柴，晚上等到了极光，这次也拍下来了。晚饭烤得巨难吃，日记里写的是「还是吃泡面香」。
 
-  <img src="https://pics.naaln.com/2026-12-28-68f109aa65564ed4b68a3636bf83fd24.png-basicBlog" alt="2 月 16 日，基律纳附近营地上空的极光（AI 重绘）" width="480">
+  <img src="https://pics.naaln.com/2026-12-28-68f109aa65564ed4b68a3636bf83fd24.png-basicBlog" alt="基律纳附近营地上空的极光" width="480">
 
-  *2 月 16 日，基律纳附近营地上空的极光（AI 重绘）。*
+  *2 月 16 日，基律纳附近营地上空的极光。*
 
 - **泰国清迈。** 9 月 27 日中午，带小朋友去逛市集。他穿着绿背心，背着水壶，张着胳膊沿着绿篱往前走。半个多小时后，他已经坐在遮阳伞底下，一手拿着甜筒，一手拿小勺挖着吃。
 
-  <img src="https://pics.naaln.com/2026-12-28-39c26939841b4fedb6c856cab60878d4.png-basicBlog" alt="清迈市集（AI 重绘）" width="520">
+  <img src="https://pics.naaln.com/2026-12-28-39c26939841b4fedb6c856cab60878d4.png-basicBlog" alt="清迈市集" width="520">
 
-  *清迈市集（AI 重绘）。*
+  *清迈市集。*
 
 - **东京和长野。** 户隐那天把巴士往后改了两次，到了又坚持走到奥社，结果来不及去中社。回想起来，最好看的还是路上的随神门。去看雪猴那天倒很开心。看它们泡澡，好惬意。
 
-  <img src="https://pics.naaln.com/2026-12-28-ea53a7a9271d40f5959e6c6ba47d5651.png-basicBlog" alt="12 月 17 日，夜晚的东京塔（AI 重绘）" width="360">
+  <img src="https://pics.naaln.com/2026-12-28-ea53a7a9271d40f5959e6c6ba47d5651.png-basicBlog" alt="夜晚的东京塔" width="360">
 
-  *12 月 17 日，夜晚的东京塔（AI 重绘）。*
+  *12 月 17 日，夜晚的东京塔。*
 
-  <img src="https://pics.naaln.com/2026-12-28-baf451ac75f6417e91f3aa91a86b2ad0.png-basicBlog" alt="12 月 20 日，地狱谷雪地里的猕猴（AI 重绘）" width="360">
+  <img src="https://pics.naaln.com/2026-12-28-baf451ac75f6417e91f3aa91a86b2ad0.png-basicBlog" alt="地狱谷雪地里的猕猴" width="360">
 
-  *12 月 20 日，地狱谷雪地里的猕猴（AI 重绘）。*
+  *12 月 20 日，地狱谷雪地里的猕猴。*
 
 ## 🗓️ 今年发生的几件事
 
